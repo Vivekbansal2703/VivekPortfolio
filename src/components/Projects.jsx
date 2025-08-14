@@ -1,4 +1,7 @@
 import './Projects.css'
+import loopIcon from "../assets/loop.svg";
+import horizoneIcon from "../assets/horizone.svg";
+import blinkIcon from "../assets/blink.svg";
 
 function Projects() {
   const projects = [
@@ -8,7 +11,7 @@ function Projects() {
       description: "Built a full-stack AI-powered car marketplace, Next.js 15, and Supabase, enabling secure user authentication, real-time listings, and AI-assisted car recommendations with seamless Prisma and Gemini API integration.",
       tools: ["Mongo DB", "Clerk", "Inngest", "Imagekit", "React JS"],
       liveLink: "https://loop-soical.vercel.app",
-      imageSrc: "../src/assets/loop.svg" // Example path to an SVG or PNG
+      imageSrc: loopIcon // Example path to an SVG or PNG
     },
     {
       id: 2,
@@ -16,7 +19,7 @@ function Projects() {
       description: "Developed a desktop calendar with globally shared and synchronized calendars, allowing users to schedule meetings with other users",
       tools: ["Next JS", "Tailwind", "Gemini AI", "Prisma", "Shaden UI", "Clerk", "Arcjet"],
       liveLink: "https://horizone-ai.vercel.app",
-      imageSrc: "../src/assets/horizone.svg" // Example path to an SVG or PNG
+      imageSrc: horizoneIcon // Example path to an SVG or PNG
     },
     {
       id: 3,
@@ -24,7 +27,7 @@ function Projects() {
       description: "Built an AI-powered SaaS application with subscription billing using the PERN stack, offering features like article generation, image editing, and resume analysis",
       tools: ["React JS", "Tailwind", "Gemini AI", "ClipDrop AI", "Cloudinary", "Clerk", "Neon"],
       liveLink: "https://blink-ai-red-ten.vercel.app",
-      imageSrc: "../src/assets/blink.svg" // Example path to an SVG or PNG
+      imageSrc: blinkIcon // Example path to an SVG or PNG
     }
   ]
 
